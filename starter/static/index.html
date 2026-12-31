@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta name="description" content="Discover the coffee community's favourites and cast your vote.">
+  <title>Daily Grind — Coffee community picks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Daily Grind home">
+        <span class="brand-mark" aria-hidden="true">dg<span>.</span></span>
+        <span class="brand-name">daily<span>grind</span></span>
+      </a>
+      <span class="top-note"><span class="live-dot"></span> THE COMMUNITY COFFEE BOARD</span>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> GOOD TASTE, SHARED</p>
+          <h1>Find your next<br><em>favourite</em> cup.</h1>
+          <p class="hero-description">A little love for the brews we keep coming back to. Explore the list and vote for the coffee that makes your day.</p>
+          <a class="explore-link" href="#coffee-list">EXPLORE THE PICKS <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-label="Illustration of a coffee cup">
+          <div class="art-sun"></div><div class="art-ring"></div>
+          <div class="steam steam-one"></div><div class="steam steam-two"></div><div class="steam steam-three"></div>
+          <div class="cup"><div class="coffee"></div><div class="cup-shine"></div></div>
+          <div class="cup-handle"></div><div class="saucer"></div>
+          <span class="art-caption">BREWED WITH<br>GOOD INTENTIONS</span>
+          <span class="art-star star-one">✳</span><span class="art-star star-two">✦</span>
+        </div>
+      </section>
+      <section class="board" id="coffee-list">
+        <div class="section-heading">
+          <div><p class="eyebrow">THE PEOPLE'S MENU</p><h2>Community <em>favourites</em></h2></div>
+          <div class="total-pill"><span class="live-dot"></span><span id="total-votes">—</span> TOTAL VOTES</div>
+        </div>
+        <div class="toolbar">
+          <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Find a coffee..." autocomplete="off" aria-label="Search coffees"></label>
+          <div class="sort-wrap"><label for="sort">SORT BY</label><select id="sort"><option value="popular">Most loved</option><option value="az">A to Z</option></select></div>
+        </div>
+        <p id="message" class="status-message" role="status" aria-live="polite">Loading today's picks…</p>
+        <ol id="items" class="coffee-grid" aria-label="Coffee choices"></ol>
+        <div id="empty-state" class="empty-state" hidden><span>☕</span><h3>No coffees found</h3><p>Try another name or clear your search.</p></div>
+        <div class="board-footer"><span>ONE CUP. ONE VOTE AT A TIME.</span><span>MADE FOR COFFEE PEOPLE <b>♥</b></span></div>
+      </section>
+    </main>
+    <footer class="footer"><span>© 2026 DAILY GRIND</span><span>GOOD COFFEE BRINGS US TOGETHER.</span></footer>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
